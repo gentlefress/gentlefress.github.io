@@ -3,7 +3,7 @@
     "id": "humanoid-robotics",
     "label": "Humanoid Robotics",
     "papers": [
-      "li2026robodreamer", "li2026omega0latentpredictiveworld", "yuan2026roboforge",
+      "li2026omega0latentpredictiveworld", "li2026robodreamer", "yuan2026roboforge",
       "sun2026mosaic", "li2025robomirror", "li2026freestyle", "li2026language2loco"
     ]
   },
@@ -24,7 +24,7 @@
   {
     "id": "3d-vision",
     "label": "3D Vision",
-    "papers": ["li2027dcsnet", "qiu2025anigs", "zhu2024mcmat", "li2024gpm"]
+    "papers": ["qiu2025anigs", "zhu2024mcmat", "li2024gpm"]
   },
   {
     "id": "multimodal-learning",
